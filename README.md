@@ -34,6 +34,15 @@ other MR0A08... chip which uses the TSOP2-44 package (the 'Y' indicates this).
 Additionally, MR2A08... (512KB) or MR4A08... (2MB) chips in the same line will also be
 compatible as long as they also use the TSOP2-44 package.
 
+**NOTE:**\
+If you are planning to use JLCPCB to make the boards (and/or assemble), there are new options
+available (as of 2026) which I recommend selecting:
+1. "Gold Fingers: Yes" - This requires using a Surface Finish of ENIG, but it applies additional gold
+to the card edge fingers, which will last though more insertion/removal cycles.
+2. Along with "Gold Fingers", there is a "Bevelling" option, which I recommend to use at 30 degrees,
+to aid in the insertion process (and prootect the socket's contacts). While I chose "30 degrees",
+my boards arrived with a 45-degree bevel, so I suggest that you always check the results for yourself.
+
 
 ## Case
 

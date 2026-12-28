@@ -22,7 +22,7 @@ there is a small amount of "rotation" possible).
 There are also two different right-halves, one for the nvBMP, and one for the
 Flash cartridge.
 
-### Version 3:
+### Version 3 - ** For DIP Flash - Not Recommended **:
 
 This version has two principal changes from Version 2:
 

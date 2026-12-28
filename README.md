@@ -5,20 +5,36 @@ FX-BMP, but doesn't need batteries, and allows for several different sizes.
 
 ![FX-nvBMP cartridge](images/nvBMP.jpg)
 
-## Design
+## Board Design and Ordering
 
 I designed the board using the free version of EAGLE, which is limited to 2 layers and
 100mm x 100mm board size.  I have included the project files as well as the gerber outputs.
 
 The board design is "Rev_B", as there was a minor fault in the REV_A design.
 
-
-## Assembly
-
 I have included gerber files, as well as BOM.csv and assembly.csv files, for use with
 JLCPCB's SMD assembly service, if you are interested in taking advantage of that.
 
-The second time I tried to order, the MRAM chip was no longer available, and I have noticed
+**NOTE:**\
+If you are planning to use JLCPCB to make the boards (and/or assemble), there are new options
+available (as of 2026) which I recommend selecting:
+1. "Gold Fingers: Yes" - This requires using a Surface Finish of ENIG, but it applies additional gold
+to the card edge fingers, which will last though more insertion/removal cycles.
+2. Along with "Gold Fingers", there is a "Bevelling" option, which I recommend to use at 30 degrees,
+to aid in the insertion process (and prootect the socket's contacts). While I chose "30 degrees",
+my boards arrived with a 45-degree bevel, so I suggest that you always check the results for yourself.
+
+
+## Assembly
+
+First, don't forget to check that your PC board is correctly bevelled - if the card edge isn't bevelled,
+there is a chance that it could damage the contact pins in the edge connector inside the PC-FX. Both
+sides of the board need to be bevelled. A 30-degree bevel is ideal.
+
+### Parts
+
+The second time I tried to order parts from JLCPCB, the MRAM chip was no longer available (this was during
+the semiconductor shortage during the pandemic), and I have noticed
 in the past that the empty area would be filled with solder paste and would not be smooth
 upon delivery, making it more difficult to solder my own parts on... so I made a special
 "empty_MRAM_variant" set of gerbers/BOM.csv/assembly.csv files. The way I used these was to
@@ -33,15 +49,6 @@ The MRAM part in use is MR0A08BCYS35 (TSOP2-44 package), but you could substitut
 other MR0A08... chip which uses the TSOP2-44 package (the 'Y' indicates this).
 Additionally, MR2A08... (512KB) or MR4A08... (2MB) chips in the same line will also be
 compatible as long as they also use the TSOP2-44 package.
-
-**NOTE:**\
-If you are planning to use JLCPCB to make the boards (and/or assemble), there are new options
-available (as of 2026) which I recommend selecting:
-1. "Gold Fingers: Yes" - This requires using a Surface Finish of ENIG, but it applies additional gold
-to the card edge fingers, which will last though more insertion/removal cycles.
-2. Along with "Gold Fingers", there is a "Bevelling" option, which I recommend to use at 30 degrees,
-to aid in the insertion process (and prootect the socket's contacts). While I chose "30 degrees",
-my boards arrived with a 45-degree bevel, so I suggest that you always check the results for yourself.
 
 
 ## Case
